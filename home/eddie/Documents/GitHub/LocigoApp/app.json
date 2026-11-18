@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Locigo",
+    "slug": "locigo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArch": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "backgroundColor": "#121223"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eddie.locigo"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.eddie.locigo"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image",
+        {
+          "fonts": ["./assets/fonts/Inter.ttf"]
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "YOUR_PROJECT_ID"
+      }
+    }
+  }
+}
