@@ -4,11 +4,12 @@
     "slug": "locigo",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "newArch": true,
+    "icon": "./assets/icon.png",
     "splash": {
       "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
       "backgroundColor": "#121223"
     },
     "ios": {
@@ -16,25 +17,15 @@
       "bundleIdentifier": "com.eddie.locigo"
     },
     "android": {
+      "package": "com.eddie.locigo",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "edgeToEdgeEnabled": true,
-      "package": "com.eddie.locigo"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#121223"
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "plugins": [
-      [
-        "expo-image",
-        {
-          "fonts": ["./assets/fonts/Inter.ttf"]
-        }
-      ]
-    ],
     "extra": {
       "eas": {
         "projectId": "YOUR_PROJECT_ID"

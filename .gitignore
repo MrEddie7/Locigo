@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# native gerado pelo Expo (Continuous Native Generation)
+/android
+/ios
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# variáveis de ambiente / segredos locais
+.env
+.env*.local
+
+# ferramentas locais
+.freebuff/
+
+# typescript
+*.tsbuildinfo

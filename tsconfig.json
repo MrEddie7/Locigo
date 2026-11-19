@@ -6,15 +6,13 @@
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "jsx": "react-native",
-    "baseUrl": ".",
     "paths": {
-      "@/*": ["app/*"]
+      "@/*": ["./app/*"]
     }
   },
   "include": [
     "app/**/*",
-    "App.ts",
-    "index.ts"
+    "App.ts"
   ],
   "exclude": [
     "node_modules"
