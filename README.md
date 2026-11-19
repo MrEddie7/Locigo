@@ -10,20 +10,20 @@ Com autenticação, galeria de peças e detalhes históricos de cada item, o Loc
 
 Construído com **Expo**, **React Native** e **TypeScript**, com identidade visual escura em rosa, roxo e azul.
 
-> 🚧 **Status: em desenvolvimento.** A estrutura visual, as telas e os dados de demonstração já estão no repositório; a integração com o Firebase e alguns ajustes de tipagem/navegação ainda estão pendentes (veja [Roadmap](#roadmap)).
+> **Status: em desenvolvimento.** A estrutura visual, as telas e os dados de demonstração já estão no repositório; a integração com o Firebase e alguns ajustes de tipagem/navegação ainda estão pendentes (veja [Roadmap](#roadmap)).
 
 ![Expo](https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-a%20definir-lightgrey)
 
-## 📱 Telas
+## Telas
 
 | | | |
 |:---:|:---:|:---:|
 | ![Tela 1](docs/screenshots/screenshot-1.png) | ![Tela 2](docs/screenshots/screenshot-2.png) | ![Tela 3](docs/screenshots/screenshot-3.png) |
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Login e cadastro** — telas de autenticação com formulários estilizados e aviso de conexão.
 - **Galeria** — grade de peças com filtros por **década** e **categoria**, além de busca textual por nome, descrição, origem ou época.
@@ -31,7 +31,7 @@ Construído com **Expo**, **React Native** e **TypeScript**, com identidade visu
 - **Tema escuro** — paleta centralizada em `app/theme/colors.ts`.
 - **Dados de demonstração** — peças cadastradas localmente em `app/data/fashion.ts`, sem necessidade de backend para navegar.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 | Camada | Tecnologia |
 |---|---|
@@ -42,7 +42,7 @@ Construído com **Expo**, **React Native** e **TypeScript**, com identidade visu
 | Autenticação | Firebase Authentication |
 | Build/distribuição | EAS Build |
 
-## 📂 Estrutura do projeto
+## Estrutura do projeto
 
 ```text
 .
@@ -64,7 +64,7 @@ Construído com **Expo**, **React Native** e **TypeScript**, com identidade visu
 └── tsconfig.json
 ```
 
-## 🚀 Como rodar
+## Como rodar
 
 ### Pré-requisitos
 
@@ -95,7 +95,7 @@ npm run web       # abre no navegador
 npm run typecheck # verifica os tipos com TypeScript
 ```
 
-## 🔥 Configuração do Firebase
+## Configuração do Firebase
 
 As credenciais ficam em `app/services/firebase.ts` e estão com **placeholders**. Para usar um projeto Firebase real:
 
@@ -103,9 +103,9 @@ As credenciais ficam em `app/services/firebase.ts` e estão com **placeholders**
 2. Ative o provedor **E-mail/senha** em *Authentication*.
 3. Preencha as chaves em `app/services/firebase.ts` (ou use variáveis de ambiente).
 
-> ⚠️ Nunca commite chaves reais nem arquivos `.env` com segredos. O `.gitignore` já ignora `.env` e `.env*.local`.
+> **Atenção:** nunca commite chaves reais nem arquivos `.env` com segredos. O `.gitignore` já ignora `.env` e `.env*.local`.
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] Estrutura visual e telas (login, cadastro, home, galeria, detalhe)
 - [x] Paleta de cores e tema escuro
@@ -116,14 +116,14 @@ As credenciais ficam em `app/services/firebase.ts` e estão com **placeholders**
 - [ ] Testes automatizados
 - [ ] Build de produção com EAS
 
-## 📝 Origem
+## Origem
 
 Projeto inspirado no **appmoda** (Kotlin/Android com Jetpack Compose), redesenhado para React Native com foco em uma experiência mobile multiplataforma.
 
-## 👤 Autor
+## Autor
 
 **Eduardo Cavalcante de Brito** ([@MrEddie7](https://github.com/MrEddie7))
 
 ---
 
-Se este projeto te ajudou de alguma forma, deixe uma ⭐ no repositório!
+Se este projeto te ajudou de alguma forma, deixe uma estrela no repositório!
