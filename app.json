@@ -5,31 +5,39 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
-    "newArch": true,
     "icon": "./assets/icon.png",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#121223"
+      "backgroundColor": "#07111F"
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.eddie.locigo"
+      "bundleIdentifier": "com.eddie.locigo",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "O Locigo usa sua localização para mostrar pontos turísticos próximos e enviar curiosidades históricas quando você passa perto deles."
+      }
     },
     "android": {
       "package": "com.eddie.locigo",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#121223"
+        "backgroundColor": "#07111F"
       }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    },
-    "extra": {
-      "eas": {
-        "projectId": "YOUR_PROJECT_ID"
-      }
-    }
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O Locigo usa sua localização para mostrar pontos turísticos próximos e enviar curiosidades históricas quando você passa perto deles."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#22D3EE"
+        }
+      ]
+    ]
   }
 }

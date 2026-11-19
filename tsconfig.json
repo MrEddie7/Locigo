@@ -7,12 +7,13 @@
     "allowSyntheticDefaultImports": true,
     "jsx": "react-native",
     "paths": {
-      "@/*": ["./app/*"]
+      "@/*": ["./src/*"]
     }
   },
   "include": [
-    "app/**/*",
-    "App.ts"
+    "src/**/*",
+    "App.tsx",
+    "index.ts"
   ],
   "exclude": [
     "node_modules"
